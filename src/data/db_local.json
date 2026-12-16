@@ -1532,7 +1532,7 @@
             "decision": "PENDING",
             "decision_notes": "Bidding opens on 2026-12-17. Pre-bidding score: 2/8.; GMP (2.93%) currently below 20% target.",
             "created_at": "2026-12-11T23:00:18.733934+00:00",
-            "updated_at": "2026-12-15T11:53:31.419328+00:00"
+            "updated_at": "2026-12-16T05:42:15.293247+00:00"
         },
         {
             "id": 90,
@@ -2312,33 +2312,7 @@
             "decision": "PENDING",
             "decision_notes": "Bidding opens on 2026-12-17. Pre-bidding score: 3/8.; GMP (8.0%) currently below 20% target.; Healthy capital structure (<50% OFS).",
             "created_at": "2026-12-14T13:01:37.410033+00:00",
-            "updated_at": "2026-12-15T11:53:21.931158+00:00"
-        },
-        {
-            "id": 124,
-            "name": "Sillverton Industries",
-            "symbol": "SILLVERTON",
-            "price_band_low": 68.0,
-            "price_band_high": 72.0,
-            "issue_size_cr": 425.0,
-            "fresh_issue_cr": 255.8,
-            "ofs_cr": 169.2,
-            "lot_size": 208,
-            "retail_lot_cost": 14976.0,
-            "open_date": "2026-12-16",
-            "close_date": "2026-12-18",
-            "allotment_date": null,
-            "refund_date": null,
-            "listing_date": "2026-12-23",
-            "status": "upcoming",
-            "listing_price": null,
-            "listing_gains_pct": null,
-            "market_cap_cr": 2023.07,
-            "post_ipo_promoter_holding_pct": 79.07,
-            "decision": "PENDING",
-            "decision_notes": "Bidding opens on 2026-12-16. Pre-bidding score: 4/8.; GMP (11.81%) currently below 20% target.; Healthy capital structure (<50% OFS).; Favorable valuation discount to peers.",
-            "created_at": "2026-12-11T23:00:23.142587+00:00",
-            "updated_at": "2026-12-15T11:53:38.698086+00:00"
+            "updated_at": "2026-12-16T05:42:05.270738+00:00"
         },
         {
             "id": 111,
@@ -2367,6 +2341,32 @@
             "updated_at": "2026-12-11T23:00:46.67551+00:00"
         },
         {
+            "id": 124,
+            "name": "Sillverton Industries",
+            "symbol": "SILLVERTON",
+            "price_band_low": 68.0,
+            "price_band_high": 72.0,
+            "issue_size_cr": 425.0,
+            "fresh_issue_cr": 255.8,
+            "ofs_cr": 169.2,
+            "lot_size": 208,
+            "retail_lot_cost": 14976.0,
+            "open_date": "2026-12-16",
+            "close_date": "2026-12-18",
+            "allotment_date": null,
+            "refund_date": null,
+            "listing_date": "2026-12-23",
+            "status": "bidding",
+            "listing_price": null,
+            "listing_gains_pct": null,
+            "market_cap_cr": 2023.07,
+            "post_ipo_promoter_holding_pct": 79.07,
+            "decision": "NO",
+            "decision_notes": "Failed Demand: Bidding subscriptions did not cross the 30x threshold.; Failed Sentiment: GMP is too low (<20% premium), showing weak listing day demand.; Passed only 4/8 metrics. Core fundamentals or valuation discount checks failed.",
+            "created_at": "2026-12-11T23:00:23.142587+00:00",
+            "updated_at": "2026-12-16T05:40:53.193346+00:00"
+        },
+        {
             "id": 108,
             "name": "Encube Ethicals",
             "symbol": "ENCUBEETH",
@@ -2391,32 +2391,6 @@
             "decision_notes": "Passed only 4/8 metrics. Core fundamentals or valuation discount checks failed.",
             "created_at": "2026-11-30T06:52:55.392918+00:00",
             "updated_at": "2026-12-08T17:51:22.221206+00:00"
-        },
-        {
-            "id": 128,
-            "name": "Ujin Pharma",
-            "symbol": "UJINPHARM",
-            "price_band_low": 145.0,
-            "price_band_high": 153.0,
-            "issue_size_cr": 293.02,
-            "fresh_issue_cr": 181.6,
-            "ofs_cr": 111.42,
-            "lot_size": 90,
-            "retail_lot_cost": 13770.0,
-            "open_date": "2026-12-17",
-            "close_date": "2026-12-21",
-            "allotment_date": null,
-            "refund_date": null,
-            "listing_date": "2026-12-24",
-            "status": "upcoming",
-            "listing_price": null,
-            "listing_gains_pct": null,
-            "market_cap_cr": 1023.1,
-            "post_ipo_promoter_holding_pct": 70.13,
-            "decision": "PENDING",
-            "decision_notes": "Bidding opens on 2026-12-17. Pre-bidding score: 5/8.; GMP (3.27%) currently below 20% target.; Healthy capital structure (<50% OFS).; Favorable valuation discount to peers.",
-            "created_at": "2026-12-14T13:01:25.224356+00:00",
-            "updated_at": "2026-12-15T11:53:10.719495+00:00"
         },
         {
             "id": 107,
@@ -2445,6 +2419,32 @@
             "updated_at": "2026-12-07T02:20:32.879046+00:00"
         },
         {
+            "id": 125,
+            "name": "Svatantra Microfin",
+            "symbol": "SVATANTRA",
+            "price_band_low": 104.0,
+            "price_band_high": 110.0,
+            "issue_size_cr": 2116.21,
+            "fresh_issue_cr": 1366.21,
+            "ofs_cr": 750.0,
+            "lot_size": 136,
+            "retail_lot_cost": 14960.0,
+            "open_date": "2026-12-16",
+            "close_date": "2026-12-18",
+            "allotment_date": null,
+            "refund_date": null,
+            "listing_date": "2026-12-23",
+            "status": "bidding",
+            "listing_price": null,
+            "listing_gains_pct": null,
+            "market_cap_cr": 10200.05,
+            "post_ipo_promoter_holding_pct": 52.32,
+            "decision": "NO",
+            "decision_notes": "Failed Demand: Bidding subscriptions did not cross the 30x threshold.; Failed Sentiment: GMP is too low (<20% premium), showing weak listing day demand.",
+            "created_at": "2026-12-11T23:00:27.982885+00:00",
+            "updated_at": "2026-12-16T05:41:07.998647+00:00"
+        },
+        {
             "id": 114,
             "name": "Veritas Finance",
             "symbol": "VERITASFI",
@@ -2471,56 +2471,30 @@
             "updated_at": "2026-12-13T21:03:11.163981+00:00"
         },
         {
-            "id": 125,
-            "name": "Svatantra Microfin",
-            "symbol": "SVATANTRA",
-            "price_band_low": 104.0,
-            "price_band_high": 110.0,
-            "issue_size_cr": 2116.21,
-            "fresh_issue_cr": 1366.21,
-            "ofs_cr": 750.0,
-            "lot_size": 136,
-            "retail_lot_cost": 14960.0,
-            "open_date": "2026-12-16",
-            "close_date": "2026-12-18",
+            "id": 128,
+            "name": "Ujin Pharma",
+            "symbol": "UJINPHARM",
+            "price_band_low": 145.0,
+            "price_band_high": 153.0,
+            "issue_size_cr": 293.02,
+            "fresh_issue_cr": 181.6,
+            "ofs_cr": 111.42,
+            "lot_size": 90,
+            "retail_lot_cost": 13770.0,
+            "open_date": "2026-12-17",
+            "close_date": "2026-12-21",
             "allotment_date": null,
             "refund_date": null,
-            "listing_date": "2026-12-23",
+            "listing_date": "2026-12-24",
             "status": "upcoming",
             "listing_price": null,
             "listing_gains_pct": null,
-            "market_cap_cr": 10200.05,
-            "post_ipo_promoter_holding_pct": 52.32,
+            "market_cap_cr": 1023.1,
+            "post_ipo_promoter_holding_pct": 70.13,
             "decision": "PENDING",
-            "decision_notes": "Bidding opens on 2026-12-16. Pre-bidding score: 5/8.; GMP (3.64%) currently below 20% target.; Healthy capital structure (<50% OFS).; Favorable valuation discount to peers.",
-            "created_at": "2026-12-11T23:00:27.982885+00:00",
-            "updated_at": "2026-12-15T11:53:45.614595+00:00"
-        },
-        {
-            "id": 120,
-            "name": "Social Worth Technologies",
-            "symbol": "SOCIALWOR",
-            "price_band_low": 170.0,
-            "price_band_high": 179.0,
-            "issue_size_cr": 1418.39,
-            "fresh_issue_cr": 0.0,
-            "ofs_cr": 0.0,
-            "lot_size": 83,
-            "retail_lot_cost": 14857.0,
-            "open_date": "2026-12-10",
-            "close_date": "2026-12-14",
-            "allotment_date": null,
-            "refund_date": null,
-            "listing_date": "2026-12-17",
-            "status": "closed",
-            "listing_price": null,
-            "listing_gains_pct": null,
-            "market_cap_cr": 0.0,
-            "post_ipo_promoter_holding_pct": 0.0,
-            "decision": "NO",
-            "decision_notes": "Failed Demand: Bidding subscriptions did not cross the 30x threshold.; Failed Sentiment: GMP is too low (<20% premium), showing weak listing day demand.; Passed only 3/8 metrics. Core fundamentals or valuation discount checks failed.",
-            "created_at": "2026-12-07T12:51:49.652658+00:00",
-            "updated_at": "2026-12-15T11:53:52.97028+00:00"
+            "decision_notes": "Bidding opens on 2026-12-17. Pre-bidding score: 5/8.; GMP (3.27%) currently below 20% target.; Healthy capital structure (<50% OFS).; Favorable valuation discount to peers.",
+            "created_at": "2026-12-14T13:01:25.224356+00:00",
+            "updated_at": "2026-12-16T05:41:52.014141+00:00"
         },
         {
             "id": 117,
@@ -2572,85 +2546,7 @@
             "decision": "YES",
             "decision_notes": "Strong listing potential. Passed 5/8 metrics including QIB/retail demand and GMP premiums.",
             "created_at": "2026-12-07T12:52:02.254795+00:00",
-            "updated_at": "2026-12-15T11:53:56.13177+00:00"
-        },
-        {
-            "id": 118,
-            "name": "Oravel Stays Ltd. (Oravel Stays (OYO) IPO)",
-            "symbol": "ORAVELSTA",
-            "price_band_low": 12.0,
-            "price_band_high": 13.0,
-            "issue_size_cr": 3350.0,
-            "fresh_issue_cr": 0.0,
-            "ofs_cr": 0.0,
-            "lot_size": 1153,
-            "retail_lot_cost": 14989.0,
-            "open_date": "2026-12-11",
-            "close_date": "2026-12-15",
-            "allotment_date": null,
-            "refund_date": null,
-            "listing_date": "2026-12-18",
-            "status": "bidding",
-            "listing_price": null,
-            "listing_gains_pct": null,
-            "market_cap_cr": 0.0,
-            "post_ipo_promoter_holding_pct": 0.0,
-            "decision": "NO",
-            "decision_notes": "Failed Demand: Bidding subscriptions did not cross the 30x threshold.; Failed Sentiment: GMP is too low (<20% premium), showing weak listing day demand.; Passed only 2/8 metrics. Core fundamentals or valuation discount checks failed.",
-            "created_at": "2026-12-07T12:51:35.055131+00:00",
-            "updated_at": "2026-12-11T05:29:29.618357+00:00"
-        },
-        {
-            "id": 122,
-            "name": "Oravel Stays Ltd (OYO)",
-            "symbol": "ORAVELSTA",
-            "price_band_low": 12.0,
-            "price_band_high": 13.0,
-            "issue_size_cr": 3350.0,
-            "fresh_issue_cr": 0.0,
-            "ofs_cr": 0.0,
-            "lot_size": 1153,
-            "retail_lot_cost": 14989.0,
-            "open_date": "2026-12-11",
-            "close_date": "2026-12-15",
-            "allotment_date": null,
-            "refund_date": null,
-            "listing_date": "2026-12-18",
-            "status": "bidding",
-            "listing_price": null,
-            "listing_gains_pct": null,
-            "market_cap_cr": 0.0,
-            "post_ipo_promoter_holding_pct": 0.0,
-            "decision": "NO",
-            "decision_notes": "Failed Demand: Bidding subscriptions did not cross the 30x threshold.; Failed Sentiment: GMP is too low (<20% premium), showing weak listing day demand.; Passed only 2/8 metrics. Core fundamentals or valuation discount checks failed.",
-            "created_at": "2026-12-11T22:59:39.213442+00:00",
-            "updated_at": "2026-12-15T11:52:45.874406+00:00"
-        },
-        {
-            "id": 119,
-            "name": "Atomberg Technologies",
-            "symbol": "ATOMBERGT",
-            "price_band_low": 120.0,
-            "price_band_high": 127.0,
-            "issue_size_cr": 1329.26,
-            "fresh_issue_cr": 424.69,
-            "ofs_cr": 904.57,
-            "lot_size": 118,
-            "retail_lot_cost": 14986.0,
-            "open_date": "2026-12-11",
-            "close_date": "2026-12-15",
-            "allotment_date": null,
-            "refund_date": null,
-            "listing_date": "2026-12-18",
-            "status": "bidding",
-            "listing_price": null,
-            "listing_gains_pct": null,
-            "market_cap_cr": 6968.69,
-            "post_ipo_promoter_holding_pct": 25.93,
-            "decision": "NO",
-            "decision_notes": "Passed only 4/8 metrics. Core fundamentals or valuation discount checks failed.",
-            "created_at": "2026-12-07T12:51:44.192232+00:00",
-            "updated_at": "2026-12-15T11:52:51.860979+00:00"
+            "updated_at": "2026-12-15T11:54:03.977265+00:00"
         },
         {
             "id": 127,
@@ -2661,8 +2557,8 @@
             "issue_size_cr": 1100.0,
             "fresh_issue_cr": 925.0,
             "ofs_cr": 175.0,
-            "lot_size": 1,
-            "retail_lot_cost": 539.0,
+            "lot_size": 27,
+            "retail_lot_cost": 14553.0,
             "open_date": "2026-12-18",
             "close_date": "2026-12-22",
             "allotment_date": null,
@@ -2674,9 +2570,9 @@
             "market_cap_cr": 9010.0,
             "post_ipo_promoter_holding_pct": 87.37,
             "decision": "PENDING",
-            "decision_notes": "Bidding opens on 2026-12-18. Pre-bidding score: 5/8.; GMP (+46.38%) indicates solid listing interest.; Healthy capital structure (<50% OFS).",
+            "decision_notes": "Bidding opens on 2026-12-18. Pre-bidding score: 5/8.; GMP (+54.73%) indicates solid listing interest.; Healthy capital structure (<50% OFS).",
             "created_at": "2026-12-14T13:01:09.047358+00:00",
-            "updated_at": "2026-12-15T11:52:57.270803+00:00"
+            "updated_at": "2026-12-16T05:41:25.119436+00:00"
         },
         {
             "id": 126,
@@ -2700,9 +2596,113 @@
             "market_cap_cr": 24485.35,
             "post_ipo_promoter_holding_pct": 85.0,
             "decision": "PENDING",
-            "decision_notes": "Bidding opens on 2026-12-17. Pre-bidding score: 3/8.; GMP (+22.59%) indicates solid listing interest.; Favorable valuation discount to peers.",
+            "decision_notes": "Bidding opens on 2026-12-17. Pre-bidding score: 3/8.; GMP (+23.76%) indicates solid listing interest.; Favorable valuation discount to peers.",
             "created_at": "2026-12-12T14:00:53.135212+00:00",
-            "updated_at": "2026-12-15T11:53:03.956072+00:00"
+            "updated_at": "2026-12-16T05:41:36.671954+00:00"
+        },
+        {
+            "id": 122,
+            "name": "Oravel Stays Ltd (OYO)",
+            "symbol": "ORAVELSTA",
+            "price_band_low": 12.0,
+            "price_band_high": 13.0,
+            "issue_size_cr": 3350.0,
+            "fresh_issue_cr": 0.0,
+            "ofs_cr": 0.0,
+            "lot_size": 1153,
+            "retail_lot_cost": 14989.0,
+            "open_date": "2026-12-11",
+            "close_date": "2026-12-15",
+            "allotment_date": null,
+            "refund_date": null,
+            "listing_date": "2026-12-18",
+            "status": "closed",
+            "listing_price": null,
+            "listing_gains_pct": null,
+            "market_cap_cr": 0.0,
+            "post_ipo_promoter_holding_pct": 0.0,
+            "decision": "NO",
+            "decision_notes": "Failed Demand: Bidding subscriptions did not cross the 30x threshold.; Failed Sentiment: GMP is too low (<20% premium), showing weak listing day demand.; Passed only 2/8 metrics. Core fundamentals or valuation discount checks failed.",
+            "created_at": "2026-12-11T22:59:39.213442+00:00",
+            "updated_at": "2026-12-16T05:42:24.328591+00:00"
+        },
+        {
+            "id": 119,
+            "name": "Atomberg Technologies",
+            "symbol": "ATOMBERGT",
+            "price_band_low": 120.0,
+            "price_band_high": 127.0,
+            "issue_size_cr": 1329.26,
+            "fresh_issue_cr": 424.69,
+            "ofs_cr": 904.57,
+            "lot_size": 118,
+            "retail_lot_cost": 14986.0,
+            "open_date": "2026-12-11",
+            "close_date": "2026-12-15",
+            "allotment_date": null,
+            "refund_date": null,
+            "listing_date": "2026-12-18",
+            "status": "closed",
+            "listing_price": null,
+            "listing_gains_pct": null,
+            "market_cap_cr": 6968.69,
+            "post_ipo_promoter_holding_pct": 25.93,
+            "decision": "NO",
+            "decision_notes": "Failed Demand: Bidding subscriptions did not cross the 30x threshold.; Passed only 3/8 metrics. Core fundamentals or valuation discount checks failed.",
+            "created_at": "2026-12-07T12:51:44.192232+00:00",
+            "updated_at": "2026-12-16T05:42:29.838428+00:00"
+        },
+        {
+            "id": 120,
+            "name": "Social Worth Technologies",
+            "symbol": "SOCIALWOR",
+            "price_band_low": 170.0,
+            "price_band_high": 179.0,
+            "issue_size_cr": 1418.39,
+            "fresh_issue_cr": 750.0,
+            "ofs_cr": 668.39,
+            "lot_size": 83,
+            "retail_lot_cost": 14857.0,
+            "open_date": "2026-12-10",
+            "close_date": "2026-12-14",
+            "allotment_date": null,
+            "refund_date": null,
+            "listing_date": "2026-12-17",
+            "status": "closed",
+            "listing_price": null,
+            "listing_gains_pct": null,
+            "market_cap_cr": 6800.83,
+            "post_ipo_promoter_holding_pct": 0.0,
+            "decision": "NO",
+            "decision_notes": "Failed Demand: Bidding subscriptions did not cross the 30x threshold.; Failed Sentiment: GMP is too low (<20% premium), showing weak listing day demand.; Passed only 3/8 metrics. Core fundamentals or valuation discount checks failed.",
+            "created_at": "2026-12-07T12:51:49.652658+00:00",
+            "updated_at": "2026-12-16T05:42:34.528684+00:00"
+        },
+        {
+            "id": 118,
+            "name": "Oravel Stays Ltd. (Oravel Stays (OYO) IPO)",
+            "symbol": "ORAVELSTA",
+            "price_band_low": 12.0,
+            "price_band_high": 13.0,
+            "issue_size_cr": 3350.0,
+            "fresh_issue_cr": 0.0,
+            "ofs_cr": 0.0,
+            "lot_size": 1153,
+            "retail_lot_cost": 14989.0,
+            "open_date": "2026-12-11",
+            "close_date": "2026-12-15",
+            "allotment_date": null,
+            "refund_date": null,
+            "listing_date": "2026-12-18",
+            "status": "closed",
+            "listing_price": null,
+            "listing_gains_pct": null,
+            "market_cap_cr": 0.0,
+            "post_ipo_promoter_holding_pct": 0.0,
+            "decision": "NO",
+            "decision_notes": "Failed Demand: Bidding subscriptions did not cross the 30x threshold.; Failed Sentiment: GMP is too low (<20% premium), showing weak listing day demand.; Passed only 2/8 metrics. Core fundamentals or valuation discount checks failed.",
+            "created_at": "2026-12-07T12:51:35.055131+00:00",
+            "updated_at": "2026-12-16T05:42:38.861539+00:00"
         }
     ],
     "subscriptions": [
@@ -9195,6 +9195,106 @@
             "retail": 12.4,
             "total": 16.5,
             "updated_at": "2026-12-15T11:53:53.492352+00:00"
+        },
+        {
+            "id": 658,
+            "ipo_id": 124,
+            "date": "2026-12-16",
+            "qib": 0.0,
+            "nii": 0.38,
+            "retail": 0.16,
+            "total": 0.16,
+            "updated_at": "2026-12-16T05:40:54.88469+00:00"
+        },
+        {
+            "id": 659,
+            "ipo_id": 125,
+            "date": "2026-12-16",
+            "qib": 0.0,
+            "nii": 0.0,
+            "retail": 0.0,
+            "total": 0.0,
+            "updated_at": "2026-12-16T05:41:09.549265+00:00"
+        },
+        {
+            "id": 660,
+            "ipo_id": 127,
+            "date": "2026-12-16",
+            "qib": 0.0,
+            "nii": 0.0,
+            "retail": 0.0,
+            "total": 0.0,
+            "updated_at": "2026-12-16T05:41:26.679819+00:00"
+        },
+        {
+            "id": 661,
+            "ipo_id": 126,
+            "date": "2026-12-16",
+            "qib": 0.0,
+            "nii": 0.0,
+            "retail": 0.0,
+            "total": 0.0,
+            "updated_at": "2026-12-16T05:41:38.224561+00:00"
+        },
+        {
+            "id": 662,
+            "ipo_id": 128,
+            "date": "2026-12-16",
+            "qib": 0.0,
+            "nii": 0.0,
+            "retail": 0.0,
+            "total": 0.0,
+            "updated_at": "2026-12-16T05:41:53.087232+00:00"
+        },
+        {
+            "id": 663,
+            "ipo_id": 129,
+            "date": "2026-12-16",
+            "qib": 0.0,
+            "nii": 0.0,
+            "retail": 0.0,
+            "total": 0.0,
+            "updated_at": "2026-12-16T05:42:05.831298+00:00"
+        },
+        {
+            "id": 664,
+            "ipo_id": 123,
+            "date": "2026-12-16",
+            "qib": 0.0,
+            "nii": 0.0,
+            "retail": 0.0,
+            "total": 0.0,
+            "updated_at": "2026-12-16T05:42:16.359235+00:00"
+        },
+        {
+            "id": 665,
+            "ipo_id": 122,
+            "date": "2026-12-16",
+            "qib": 24.5,
+            "nii": 18.2,
+            "retail": 12.4,
+            "total": 16.5,
+            "updated_at": "2026-12-16T05:42:24.888041+00:00"
+        },
+        {
+            "id": 666,
+            "ipo_id": 119,
+            "date": "2026-12-16",
+            "qib": 24.5,
+            "nii": 18.2,
+            "retail": 12.4,
+            "total": 16.5,
+            "updated_at": "2026-12-16T05:42:30.395938+00:00"
+        },
+        {
+            "id": 667,
+            "ipo_id": 120,
+            "date": "2026-12-16",
+            "qib": 24.5,
+            "nii": 18.2,
+            "retail": 12.4,
+            "total": 16.5,
+            "updated_at": "2026-12-16T05:42:35.06573+00:00"
         }
     ],
     "gmp_history": [
@@ -15029,6 +15129,96 @@
             "estimated_listing": 181.0,
             "implied_gain_pct": 1.12,
             "updated_at": "2026-12-15T11:53:54.001151+00:00"
+        },
+        {
+            "id": 657,
+            "ipo_id": 124,
+            "date": "2026-12-16",
+            "gmp_rs": 9.0,
+            "estimated_listing": 81.0,
+            "implied_gain_pct": 12.5,
+            "updated_at": "2026-12-16T05:40:56.479736+00:00"
+        },
+        {
+            "id": 658,
+            "ipo_id": 125,
+            "date": "2026-12-16",
+            "gmp_rs": 2.0,
+            "estimated_listing": 112.0,
+            "implied_gain_pct": 1.82,
+            "updated_at": "2026-12-16T05:41:11.081659+00:00"
+        },
+        {
+            "id": 659,
+            "ipo_id": 127,
+            "date": "2026-12-16",
+            "gmp_rs": 294.99,
+            "estimated_listing": 833.99,
+            "implied_gain_pct": 54.73,
+            "updated_at": "2026-12-16T05:41:28.205675+00:00"
+        },
+        {
+            "id": 660,
+            "ipo_id": 126,
+            "date": "2026-12-16",
+            "gmp_rs": 100.98,
+            "estimated_listing": 525.98,
+            "implied_gain_pct": 23.76,
+            "updated_at": "2026-12-16T05:41:39.294511+00:00"
+        },
+        {
+            "id": 661,
+            "ipo_id": 128,
+            "date": "2026-12-16",
+            "gmp_rs": 5.0,
+            "estimated_listing": 158.0,
+            "implied_gain_pct": 3.27,
+            "updated_at": "2026-12-16T05:41:54.127338+00:00"
+        },
+        {
+            "id": 662,
+            "ipo_id": 129,
+            "date": "2026-12-16",
+            "gmp_rs": 21.44,
+            "estimated_listing": 289.44,
+            "implied_gain_pct": 8.0,
+            "updated_at": "2026-12-16T05:42:06.391374+00:00"
+        },
+        {
+            "id": 663,
+            "ipo_id": 123,
+            "date": "2026-12-16",
+            "gmp_rs": 24.0,
+            "estimated_listing": 843.0,
+            "implied_gain_pct": 2.93,
+            "updated_at": "2026-12-16T05:42:16.91571+00:00"
+        },
+        {
+            "id": 664,
+            "ipo_id": 122,
+            "date": "2026-12-16",
+            "gmp_rs": 0.05,
+            "estimated_listing": 13.05,
+            "implied_gain_pct": 0.38,
+            "updated_at": "2026-12-16T05:42:25.434216+00:00"
+        },
+        {
+            "id": 665,
+            "ipo_id": 119,
+            "date": "2026-12-16",
+            "gmp_rs": 55.99,
+            "estimated_listing": 182.99,
+            "implied_gain_pct": 44.09,
+            "updated_at": "2026-12-16T05:42:30.948589+00:00"
+        },
+        {
+            "id": 666,
+            "ipo_id": 120,
+            "date": "2026-12-16",
+            "gmp_rs": 2.76,
+            "estimated_listing": 181.76,
+            "implied_gain_pct": 1.54,
+            "updated_at": "2026-12-16T05:42:36.121061+00:00"
         }
     ],
     "peers": [
@@ -15383,41 +15573,6 @@
             "ipo_pe": 14.77
         },
         {
-            "id": 1419,
-            "ipo_id": 127,
-            "peer_name": "Goldiam International Ltd.",
-            "peer_pe": 24.49,
-            "ipo_pe": 29.03
-        },
-        {
-            "id": 1420,
-            "ipo_id": 126,
-            "peer_name": "United Breweries Ltd.",
-            "peer_pe": 83.31,
-            "ipo_pe": 39.94
-        },
-        {
-            "id": 1421,
-            "ipo_id": 126,
-            "peer_name": "United Spirits Ltd.",
-            "peer_pe": 59.83,
-            "ipo_pe": 39.94
-        },
-        {
-            "id": 1422,
-            "ipo_id": 126,
-            "peer_name": "Radico Khaitan Ltd.",
-            "peer_pe": 103.72,
-            "ipo_pe": 39.94
-        },
-        {
-            "id": 1423,
-            "ipo_id": 126,
-            "peer_name": "Allied Blenders & Distillers Ltd.",
-            "peer_pe": 101.66,
-            "ipo_pe": 39.94
-        },
-        {
             "id": 269,
             "ipo_id": 98,
             "peer_name": "360 One Wam Ltd.",
@@ -15500,69 +15655,6 @@
             "peer_name": "Icici Prudential Asset Management Co.Ltd.",
             "peer_pe": 45.95,
             "ipo_pe": 33.35
-        },
-        {
-            "id": 1424,
-            "ipo_id": 128,
-            "peer_name": "Shiv Texchem",
-            "peer_pe": 2.41,
-            "ipo_pe": 9.44
-        },
-        {
-            "id": 1425,
-            "ipo_id": 128,
-            "peer_name": "Deepak Nitrite",
-            "peer_pe": 39.37,
-            "ipo_pe": 9.44
-        },
-        {
-            "id": 1426,
-            "ipo_id": 128,
-            "peer_name": "Balaji Amines",
-            "peer_pe": 35.32,
-            "ipo_pe": 9.44
-        },
-        {
-            "id": 1427,
-            "ipo_id": 128,
-            "peer_name": "Alkyl Amines Chemical",
-            "peer_pe": 45.93,
-            "ipo_pe": 9.44
-        },
-        {
-            "id": 1428,
-            "ipo_id": 129,
-            "peer_name": "The Indian Hotels Company",
-            "peer_pe": 62.3,
-            "ipo_pe": 47.02
-        },
-        {
-            "id": 1429,
-            "ipo_id": 129,
-            "peer_name": "ITC Hotels",
-            "peer_pe": 47.0,
-            "ipo_pe": 47.02
-        },
-        {
-            "id": 1430,
-            "ipo_id": 129,
-            "peer_name": "EIH",
-            "peer_pe": 33.25,
-            "ipo_pe": 47.02
-        },
-        {
-            "id": 1431,
-            "ipo_id": 129,
-            "peer_name": "Lemon Tree Hotels",
-            "peer_pe": 44.44,
-            "ipo_pe": 47.02
-        },
-        {
-            "id": 1432,
-            "ipo_id": 129,
-            "peer_name": "Leela Palaces Hotels & Resorts (formerly known as Schloss Bangalore)",
-            "peer_pe": 56.16,
-            "ipo_pe": 47.02
         },
         {
             "id": 593,
@@ -15957,48 +16049,6 @@
             "ipo_pe": 19.18
         },
         {
-            "id": 1433,
-            "ipo_id": 129,
-            "peer_name": "Apeejay Surrendra Park Hotels",
-            "peer_pe": 33.15,
-            "ipo_pe": 47.02
-        },
-        {
-            "id": 1434,
-            "ipo_id": 123,
-            "peer_name": "Jupiter Wagons Ltd.",
-            "peer_pe": 48.64,
-            "ipo_pe": 92.02
-        },
-        {
-            "id": 1435,
-            "ipo_id": 123,
-            "peer_name": "Kalyani Cast-tech Ltd.",
-            "peer_pe": 40.94,
-            "ipo_pe": 92.02
-        },
-        {
-            "id": 1436,
-            "ipo_id": 124,
-            "peer_name": "Jk Paper Ltd.",
-            "peer_pe": 23.74,
-            "ipo_pe": 13.38
-        },
-        {
-            "id": 1437,
-            "ipo_id": 124,
-            "peer_name": "Kuantum Papers Ltd.",
-            "peer_pe": 13.14,
-            "ipo_pe": 13.38
-        },
-        {
-            "id": 1438,
-            "ipo_id": 124,
-            "peer_name": "Seshasayee Paper & Boards Ltd.",
-            "peer_pe": 15.89,
-            "ipo_pe": 13.38
-        },
-        {
             "id": 1176,
             "ipo_id": 109,
             "peer_name": "Transformers & Rectifiers India",
@@ -16020,34 +16070,6 @@
             "ipo_pe": 0.0
         },
         {
-            "id": 1439,
-            "ipo_id": 124,
-            "peer_name": "West Coast Paper Mills Ltd.",
-            "peer_pe": 27.67,
-            "ipo_pe": 13.38
-        },
-        {
-            "id": 1440,
-            "ipo_id": 124,
-            "peer_name": "Nr Agarwal Industries Ltd.",
-            "peer_pe": 23.41,
-            "ipo_pe": 13.38
-        },
-        {
-            "id": 1441,
-            "ipo_id": 125,
-            "peer_name": "Creditaccess Grameen Ltd",
-            "peer_pe": 20.07,
-            "ipo_pe": 7.33
-        },
-        {
-            "id": 1442,
-            "ipo_id": 125,
-            "peer_name": "Muthoot Microfin Ltd",
-            "peer_pe": 15.45,
-            "ipo_pe": 7.33
-        },
-        {
             "id": 867,
             "ipo_id": 105,
             "peer_name": "Power Mech Projects Ltd.",
@@ -16062,11 +16084,39 @@
             "ipo_pe": 24.07
         },
         {
-            "id": 1443,
-            "ipo_id": 125,
-            "peer_name": "Satin Creditcare Network Limited",
-            "peer_pe": 8.04,
-            "ipo_pe": 7.33
+            "id": 1444,
+            "ipo_id": 124,
+            "peer_name": "Jk Paper Ltd.",
+            "peer_pe": 23.74,
+            "ipo_pe": 13.38
+        },
+        {
+            "id": 1445,
+            "ipo_id": 124,
+            "peer_name": "Kuantum Papers Ltd.",
+            "peer_pe": 13.14,
+            "ipo_pe": 13.38
+        },
+        {
+            "id": 1446,
+            "ipo_id": 124,
+            "peer_name": "Seshasayee Paper & Boards Ltd.",
+            "peer_pe": 15.89,
+            "ipo_pe": 13.38
+        },
+        {
+            "id": 1447,
+            "ipo_id": 124,
+            "peer_name": "West Coast Paper Mills Ltd.",
+            "peer_pe": 27.67,
+            "ipo_pe": 13.38
+        },
+        {
+            "id": 1448,
+            "ipo_id": 124,
+            "peer_name": "Nr Agarwal Industries Ltd.",
+            "peer_pe": 23.41,
+            "ipo_pe": 13.38
         },
         {
             "id": 1247,
@@ -16125,6 +16175,118 @@
             "ipo_pe": 42.13
         },
         {
+            "id": 1449,
+            "ipo_id": 125,
+            "peer_name": "Creditaccess Grameen Ltd",
+            "peer_pe": 20.07,
+            "ipo_pe": 7.33
+        },
+        {
+            "id": 1450,
+            "ipo_id": 125,
+            "peer_name": "Muthoot Microfin Ltd",
+            "peer_pe": 15.45,
+            "ipo_pe": 7.33
+        },
+        {
+            "id": 1451,
+            "ipo_id": 125,
+            "peer_name": "Satin Creditcare Network Limited",
+            "peer_pe": 8.04,
+            "ipo_pe": 7.33
+        },
+        {
+            "id": 1452,
+            "ipo_id": 127,
+            "peer_name": "Goldiam International Ltd.",
+            "peer_pe": 24.49,
+            "ipo_pe": 29.03
+        },
+        {
+            "id": 1453,
+            "ipo_id": 126,
+            "peer_name": "United Breweries Ltd.",
+            "peer_pe": 83.31,
+            "ipo_pe": 39.94
+        },
+        {
+            "id": 1454,
+            "ipo_id": 126,
+            "peer_name": "United Spirits Ltd.",
+            "peer_pe": 59.83,
+            "ipo_pe": 39.94
+        },
+        {
+            "id": 1455,
+            "ipo_id": 126,
+            "peer_name": "Radico Khaitan Ltd.",
+            "peer_pe": 103.72,
+            "ipo_pe": 39.94
+        },
+        {
+            "id": 1456,
+            "ipo_id": 126,
+            "peer_name": "Allied Blenders & Distillers Ltd.",
+            "peer_pe": 101.66,
+            "ipo_pe": 39.94
+        },
+        {
+            "id": 1457,
+            "ipo_id": 128,
+            "peer_name": "Shiv Texchem",
+            "peer_pe": 2.41,
+            "ipo_pe": 9.44
+        },
+        {
+            "id": 1458,
+            "ipo_id": 128,
+            "peer_name": "Deepak Nitrite",
+            "peer_pe": 39.37,
+            "ipo_pe": 9.44
+        },
+        {
+            "id": 1459,
+            "ipo_id": 128,
+            "peer_name": "Balaji Amines",
+            "peer_pe": 35.32,
+            "ipo_pe": 9.44
+        },
+        {
+            "id": 1460,
+            "ipo_id": 128,
+            "peer_name": "Alkyl Amines Chemical",
+            "peer_pe": 45.93,
+            "ipo_pe": 9.44
+        },
+        {
+            "id": 1461,
+            "ipo_id": 129,
+            "peer_name": "The Indian Hotels Company",
+            "peer_pe": 62.3,
+            "ipo_pe": 47.02
+        },
+        {
+            "id": 1462,
+            "ipo_id": 129,
+            "peer_name": "ITC Hotels",
+            "peer_pe": 47.0,
+            "ipo_pe": 47.02
+        },
+        {
+            "id": 1463,
+            "ipo_id": 129,
+            "peer_name": "EIH",
+            "peer_pe": 33.25,
+            "ipo_pe": 47.02
+        },
+        {
+            "id": 1464,
+            "ipo_id": 129,
+            "peer_name": "Lemon Tree Hotels",
+            "peer_pe": 44.44,
+            "ipo_pe": 47.02
+        },
+        {
             "id": 1180,
             "ipo_id": 109,
             "peer_name": "Marsons",
@@ -16165,6 +16327,34 @@
             "peer_name": "Laxmi Dental Ltd.",
             "peer_pe": 36.06,
             "ipo_pe": 32.6
+        },
+        {
+            "id": 1465,
+            "ipo_id": 129,
+            "peer_name": "Leela Palaces Hotels & Resorts (formerly known as Schloss Bangalore)",
+            "peer_pe": 56.16,
+            "ipo_pe": 47.02
+        },
+        {
+            "id": 1466,
+            "ipo_id": 129,
+            "peer_name": "Apeejay Surrendra Park Hotels",
+            "peer_pe": 33.15,
+            "ipo_pe": 47.02
+        },
+        {
+            "id": 1467,
+            "ipo_id": 123,
+            "peer_name": "Jupiter Wagons Ltd.",
+            "peer_pe": 48.64,
+            "ipo_pe": 92.02
+        },
+        {
+            "id": 1468,
+            "ipo_id": 123,
+            "peer_name": "Kalyani Cast-tech Ltd.",
+            "peer_pe": 40.94,
+            "ipo_pe": 92.02
         },
         {
             "id": 1374,
@@ -17828,118 +18018,6 @@
             "pat_margin_pct": 4.14
         },
         {
-            "id": 5045,
-            "ipo_id": 122,
-            "fiscal_year": "30 Jun 2026",
-            "revenue_cr": 2884.34,
-            "pat_cr": 353.02,
-            "pat_margin_pct": 12.24
-        },
-        {
-            "id": 5046,
-            "ipo_id": 122,
-            "fiscal_year": "31 Mar 2026",
-            "revenue_cr": 9697.93,
-            "pat_cr": 994.18,
-            "pat_margin_pct": 10.25
-        },
-        {
-            "id": 5047,
-            "ipo_id": 122,
-            "fiscal_year": "31 Mar 2025",
-            "revenue_cr": 6325.89,
-            "pat_cr": 244.82,
-            "pat_margin_pct": 3.87
-        },
-        {
-            "id": 5048,
-            "ipo_id": 122,
-            "fiscal_year": "31 Mar 2024",
-            "revenue_cr": 5541.59,
-            "pat_cr": 229.58,
-            "pat_margin_pct": 4.14
-        },
-        {
-            "id": 5049,
-            "ipo_id": 119,
-            "fiscal_year": "31 Mar 2026",
-            "revenue_cr": 1293.77,
-            "pat_cr": 148.88,
-            "pat_margin_pct": 11.51
-        },
-        {
-            "id": 5050,
-            "ipo_id": 119,
-            "fiscal_year": "31 Mar 2025",
-            "revenue_cr": 959.51,
-            "pat_cr": 117.41,
-            "pat_margin_pct": 12.24
-        },
-        {
-            "id": 5051,
-            "ipo_id": 119,
-            "fiscal_year": "31 Mar 2024",
-            "revenue_cr": 796.98,
-            "pat_cr": 199.08,
-            "pat_margin_pct": 24.98
-        },
-        {
-            "id": 5052,
-            "ipo_id": 127,
-            "fiscal_year": "31 Mar 2026",
-            "revenue_cr": 615.51,
-            "pat_cr": 200.92,
-            "pat_margin_pct": 32.64
-        },
-        {
-            "id": 5053,
-            "ipo_id": 127,
-            "fiscal_year": "31 Mar 2025",
-            "revenue_cr": 472.5,
-            "pat_cr": 146.79,
-            "pat_margin_pct": 31.07
-        },
-        {
-            "id": 5054,
-            "ipo_id": 127,
-            "fiscal_year": "31 Mar 2024",
-            "revenue_cr": 223.19,
-            "pat_cr": 90.06,
-            "pat_margin_pct": 40.35
-        },
-        {
-            "id": 5055,
-            "ipo_id": 126,
-            "fiscal_year": "30 Sep 2026",
-            "revenue_cr": 5543.38,
-            "pat_cr": 306.39,
-            "pat_margin_pct": 5.53
-        },
-        {
-            "id": 5056,
-            "ipo_id": 126,
-            "fiscal_year": "31 Mar 2026",
-            "revenue_cr": 8814.96,
-            "pat_cr": 534.51,
-            "pat_margin_pct": 6.06
-        },
-        {
-            "id": 5057,
-            "ipo_id": 126,
-            "fiscal_year": "31 Mar 2025",
-            "revenue_cr": 9018.15,
-            "pat_cr": 437.94,
-            "pat_margin_pct": 4.86
-        },
-        {
-            "id": 5058,
-            "ipo_id": 126,
-            "fiscal_year": "31 Mar 2024",
-            "revenue_cr": 8022.54,
-            "pat_cr": 321.03,
-            "pat_margin_pct": 4.0
-        },
-        {
             "id": 4835,
             "ipo_id": 117,
             "fiscal_year": "31 Dec 2025",
@@ -17970,38 +18048,6 @@
             "revenue_cr": 5463.95,
             "pat_cr": 1286.52,
             "pat_margin_pct": 23.55
-        },
-        {
-            "id": 5059,
-            "ipo_id": 128,
-            "fiscal_year": "30 Jun 2026",
-            "revenue_cr": 1188.11,
-            "pat_cr": 27.11,
-            "pat_margin_pct": 2.28
-        },
-        {
-            "id": 5060,
-            "ipo_id": 128,
-            "fiscal_year": "31 Mar 2026",
-            "revenue_cr": 2211.26,
-            "pat_cr": 45.16,
-            "pat_margin_pct": 2.04
-        },
-        {
-            "id": 5061,
-            "ipo_id": 128,
-            "fiscal_year": "31 Mar 2025",
-            "revenue_cr": 1636.06,
-            "pat_cr": 14.29,
-            "pat_margin_pct": 0.87
-        },
-        {
-            "id": 5062,
-            "ipo_id": 128,
-            "fiscal_year": "31 Mar 2024",
-            "revenue_cr": 1497.33,
-            "pat_cr": 16.01,
-            "pat_margin_pct": 1.07
         },
         {
             "id": 4843,
@@ -18068,30 +18114,6 @@
             "pat_margin_pct": 1.81
         },
         {
-            "id": 5063,
-            "ipo_id": 129,
-            "fiscal_year": "30 Jun 2026",
-            "revenue_cr": 40.39,
-            "pat_cr": 9.58,
-            "pat_margin_pct": 23.72
-        },
-        {
-            "id": 5064,
-            "ipo_id": 129,
-            "fiscal_year": "31 Mar 2026",
-            "revenue_cr": 137.14,
-            "pat_cr": 21.67,
-            "pat_margin_pct": 15.8
-        },
-        {
-            "id": 5065,
-            "ipo_id": 129,
-            "fiscal_year": "31 Mar 2025",
-            "revenue_cr": 123.62,
-            "pat_cr": 22.09,
-            "pat_margin_pct": 17.87
-        },
-        {
             "id": 4676,
             "ipo_id": 104,
             "fiscal_year": "30 Jun 2026",
@@ -18124,47 +18146,7 @@
             "pat_margin_pct": 0.31
         },
         {
-            "id": 5066,
-            "ipo_id": 129,
-            "fiscal_year": "31 Mar 2024",
-            "revenue_cr": 96.77,
-            "pat_cr": 12.0,
-            "pat_margin_pct": 12.4
-        },
-        {
-            "id": 5067,
-            "ipo_id": 123,
-            "fiscal_year": "30 Jun 2026",
-            "revenue_cr": 27.5,
-            "pat_cr": 3.33,
-            "pat_margin_pct": 12.11
-        },
-        {
-            "id": 5068,
-            "ipo_id": 123,
-            "fiscal_year": "31 Mar 2026",
-            "revenue_cr": 117.56,
-            "pat_cr": 15.74,
-            "pat_margin_pct": 13.39
-        },
-        {
-            "id": 5069,
-            "ipo_id": 123,
-            "fiscal_year": "31 Mar 2025",
-            "revenue_cr": 325.82,
-            "pat_cr": 51.92,
-            "pat_margin_pct": 15.94
-        },
-        {
-            "id": 5070,
-            "ipo_id": 123,
-            "fiscal_year": "31 Mar 2024",
-            "revenue_cr": 243.94,
-            "pat_cr": 26.19,
-            "pat_margin_pct": 10.74
-        },
-        {
-            "id": 5071,
+            "id": 5083,
             "ipo_id": 124,
             "fiscal_year": "30 Sep 2026",
             "revenue_cr": 646.36,
@@ -18172,7 +18154,7 @@
             "pat_margin_pct": 11.69
         },
         {
-            "id": 5072,
+            "id": 5084,
             "ipo_id": 124,
             "fiscal_year": "31 Mar 2026",
             "revenue_cr": 1048.4,
@@ -18180,7 +18162,7 @@
             "pat_margin_pct": 9.69
         },
         {
-            "id": 5073,
+            "id": 5085,
             "ipo_id": 124,
             "fiscal_year": "31 Mar 2025",
             "revenue_cr": 1008.27,
@@ -18188,7 +18170,7 @@
             "pat_margin_pct": 10.3
         },
         {
-            "id": 5074,
+            "id": 5086,
             "ipo_id": 124,
             "fiscal_year": "31 Mar 2024",
             "revenue_cr": 890.09,
@@ -18196,7 +18178,7 @@
             "pat_margin_pct": 9.96
         },
         {
-            "id": 5075,
+            "id": 5087,
             "ipo_id": 125,
             "fiscal_year": "30 Sep 2026",
             "revenue_cr": 2774.91,
@@ -18204,7 +18186,7 @@
             "pat_margin_pct": 25.06
         },
         {
-            "id": 5076,
+            "id": 5088,
             "ipo_id": 125,
             "fiscal_year": "31 Mar 2026",
             "revenue_cr": 4120.91,
@@ -18212,7 +18194,7 @@
             "pat_margin_pct": 15.76
         },
         {
-            "id": 5077,
+            "id": 5089,
             "ipo_id": 125,
             "fiscal_year": "31 Mar 2025",
             "revenue_cr": 3441.02,
@@ -18220,7 +18202,7 @@
             "pat_margin_pct": 12.94
         },
         {
-            "id": 5078,
+            "id": 5090,
             "ipo_id": 125,
             "fiscal_year": "31 Mar 2024",
             "revenue_cr": 2429.23,
@@ -18228,36 +18210,28 @@
             "pat_margin_pct": 14.21
         },
         {
-            "id": 5079,
-            "ipo_id": 120,
-            "fiscal_year": "30 Sep 2026",
-            "revenue_cr": 1116.34,
-            "pat_cr": 224.59,
-            "pat_margin_pct": 20.12
+            "id": 5091,
+            "ipo_id": 127,
+            "fiscal_year": "30 Jun 2026",
+            "revenue_cr": 245.62,
+            "pat_cr": 77.58,
+            "pat_margin_pct": 31.59
         },
         {
-            "id": 5080,
-            "ipo_id": 120,
+            "id": 5092,
+            "ipo_id": 127,
             "fiscal_year": "31 Mar 2026",
-            "revenue_cr": 1601.47,
-            "pat_cr": 257.47,
-            "pat_margin_pct": 16.08
+            "revenue_cr": 624.39,
+            "pat_cr": 200.92,
+            "pat_margin_pct": 32.18
         },
         {
-            "id": 5081,
-            "ipo_id": 120,
+            "id": 5093,
+            "ipo_id": 127,
             "fiscal_year": "31 Mar 2025",
-            "revenue_cr": 1224.86,
-            "pat_cr": 113.73,
-            "pat_margin_pct": 9.29
-        },
-        {
-            "id": 5082,
-            "ipo_id": 120,
-            "fiscal_year": "31 Mar 2024",
-            "revenue_cr": 780.09,
-            "pat_cr": 101.25,
-            "pat_margin_pct": 12.98
+            "revenue_cr": 478.48,
+            "pat_cr": 146.79,
+            "pat_margin_pct": 30.68
         },
         {
             "id": 4999,
@@ -18290,6 +18264,230 @@
             "revenue_cr": 1117.49,
             "pat_cr": 245.05,
             "pat_margin_pct": 21.93
+        },
+        {
+            "id": 5094,
+            "ipo_id": 127,
+            "fiscal_year": "31 Mar 2024",
+            "revenue_cr": 227.86,
+            "pat_cr": 90.06,
+            "pat_margin_pct": 39.52
+        },
+        {
+            "id": 5095,
+            "ipo_id": 126,
+            "fiscal_year": "30 Sep 2026",
+            "revenue_cr": 5543.38,
+            "pat_cr": 306.39,
+            "pat_margin_pct": 5.53
+        },
+        {
+            "id": 5096,
+            "ipo_id": 126,
+            "fiscal_year": "31 Mar 2026",
+            "revenue_cr": 8814.96,
+            "pat_cr": 534.51,
+            "pat_margin_pct": 6.06
+        },
+        {
+            "id": 5097,
+            "ipo_id": 126,
+            "fiscal_year": "31 Mar 2025",
+            "revenue_cr": 9018.15,
+            "pat_cr": 437.94,
+            "pat_margin_pct": 4.86
+        },
+        {
+            "id": 5098,
+            "ipo_id": 126,
+            "fiscal_year": "31 Mar 2024",
+            "revenue_cr": 8022.54,
+            "pat_cr": 321.03,
+            "pat_margin_pct": 4.0
+        },
+        {
+            "id": 5099,
+            "ipo_id": 128,
+            "fiscal_year": "30 Jun 2026",
+            "revenue_cr": 1188.11,
+            "pat_cr": 27.11,
+            "pat_margin_pct": 2.28
+        },
+        {
+            "id": 5100,
+            "ipo_id": 128,
+            "fiscal_year": "31 Mar 2026",
+            "revenue_cr": 2211.26,
+            "pat_cr": 45.16,
+            "pat_margin_pct": 2.04
+        },
+        {
+            "id": 5101,
+            "ipo_id": 128,
+            "fiscal_year": "31 Mar 2025",
+            "revenue_cr": 1636.06,
+            "pat_cr": 14.29,
+            "pat_margin_pct": 0.87
+        },
+        {
+            "id": 5102,
+            "ipo_id": 128,
+            "fiscal_year": "31 Mar 2024",
+            "revenue_cr": 1497.33,
+            "pat_cr": 16.01,
+            "pat_margin_pct": 1.07
+        },
+        {
+            "id": 5103,
+            "ipo_id": 129,
+            "fiscal_year": "30 Jun 2026",
+            "revenue_cr": 40.39,
+            "pat_cr": 9.58,
+            "pat_margin_pct": 23.72
+        },
+        {
+            "id": 5104,
+            "ipo_id": 129,
+            "fiscal_year": "31 Mar 2026",
+            "revenue_cr": 137.14,
+            "pat_cr": 21.67,
+            "pat_margin_pct": 15.8
+        },
+        {
+            "id": 5105,
+            "ipo_id": 129,
+            "fiscal_year": "31 Mar 2025",
+            "revenue_cr": 123.62,
+            "pat_cr": 22.09,
+            "pat_margin_pct": 17.87
+        },
+        {
+            "id": 5106,
+            "ipo_id": 129,
+            "fiscal_year": "31 Mar 2024",
+            "revenue_cr": 96.77,
+            "pat_cr": 12.0,
+            "pat_margin_pct": 12.4
+        },
+        {
+            "id": 5107,
+            "ipo_id": 123,
+            "fiscal_year": "30 Jun 2026",
+            "revenue_cr": 27.5,
+            "pat_cr": 3.33,
+            "pat_margin_pct": 12.11
+        },
+        {
+            "id": 5108,
+            "ipo_id": 123,
+            "fiscal_year": "31 Mar 2026",
+            "revenue_cr": 117.56,
+            "pat_cr": 15.74,
+            "pat_margin_pct": 13.39
+        },
+        {
+            "id": 5109,
+            "ipo_id": 123,
+            "fiscal_year": "31 Mar 2025",
+            "revenue_cr": 325.82,
+            "pat_cr": 51.92,
+            "pat_margin_pct": 15.94
+        },
+        {
+            "id": 5110,
+            "ipo_id": 123,
+            "fiscal_year": "31 Mar 2024",
+            "revenue_cr": 243.94,
+            "pat_cr": 26.19,
+            "pat_margin_pct": 10.74
+        },
+        {
+            "id": 5111,
+            "ipo_id": 122,
+            "fiscal_year": "30 Jun 2026",
+            "revenue_cr": 2884.34,
+            "pat_cr": 353.02,
+            "pat_margin_pct": 12.24
+        },
+        {
+            "id": 5112,
+            "ipo_id": 122,
+            "fiscal_year": "31 Mar 2026",
+            "revenue_cr": 9697.93,
+            "pat_cr": 994.18,
+            "pat_margin_pct": 10.25
+        },
+        {
+            "id": 5113,
+            "ipo_id": 122,
+            "fiscal_year": "31 Mar 2025",
+            "revenue_cr": 6325.89,
+            "pat_cr": 244.82,
+            "pat_margin_pct": 3.87
+        },
+        {
+            "id": 5114,
+            "ipo_id": 122,
+            "fiscal_year": "31 Mar 2024",
+            "revenue_cr": 5541.59,
+            "pat_cr": 229.58,
+            "pat_margin_pct": 4.14
+        },
+        {
+            "id": 5115,
+            "ipo_id": 119,
+            "fiscal_year": "31 Mar 2026",
+            "revenue_cr": 1293.77,
+            "pat_cr": 148.88,
+            "pat_margin_pct": 11.51
+        },
+        {
+            "id": 5116,
+            "ipo_id": 119,
+            "fiscal_year": "31 Mar 2025",
+            "revenue_cr": 959.51,
+            "pat_cr": 117.41,
+            "pat_margin_pct": 12.24
+        },
+        {
+            "id": 5117,
+            "ipo_id": 119,
+            "fiscal_year": "31 Mar 2024",
+            "revenue_cr": 796.98,
+            "pat_cr": 199.08,
+            "pat_margin_pct": 24.98
+        },
+        {
+            "id": 5118,
+            "ipo_id": 120,
+            "fiscal_year": "30 Sep 2026",
+            "revenue_cr": 1116.34,
+            "pat_cr": 224.59,
+            "pat_margin_pct": 20.12
+        },
+        {
+            "id": 5119,
+            "ipo_id": 120,
+            "fiscal_year": "31 Mar 2026",
+            "revenue_cr": 1601.47,
+            "pat_cr": 257.47,
+            "pat_margin_pct": 16.08
+        },
+        {
+            "id": 5120,
+            "ipo_id": 120,
+            "fiscal_year": "31 Mar 2025",
+            "revenue_cr": 1224.86,
+            "pat_cr": 113.73,
+            "pat_margin_pct": 9.29
+        },
+        {
+            "id": 5121,
+            "ipo_id": 120,
+            "fiscal_year": "31 Mar 2024",
+            "revenue_cr": 780.09,
+            "pat_cr": 101.25,
+            "pat_margin_pct": 12.98
         }
     ],
     "anchor_investors": [
